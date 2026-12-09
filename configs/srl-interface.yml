@@ -13,4 +13,4 @@ spec:
       interface:
       - name: "system0"
         admin-state: "enable"
-        description: "k3s-system0-sdcio"
+        description: "k3s-system0-sdcio-demo"
