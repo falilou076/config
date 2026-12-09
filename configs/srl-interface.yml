@@ -1,0 +1,16 @@
+apiVersion: config.sdcio.dev/v1alpha1
+kind: Config
+metadata:
+  name: test-interface
+  namespace: default
+  labels:
+    config.sdcio.dev/targetName: srl1
+spec:
+  priority: 10
+  config:
+  - path: /
+    value:
+      interface:
+      - name: "system0"
+        admin-state: "enable"
+        description: "k3s-system0-sdcio"

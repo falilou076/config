@@ -1,0 +1,17 @@
+apiVersion: config.sdcio.dev/v1alpha1
+kind: Config
+metadata:
+  name: srl1-banner-test
+  namespace: default
+  labels:
+    config.sdcio.dev/targetName: srl1
+spec:
+  priority: 10
+  config:
+    - path: /system/banner
+      value:
+        login-banner: "Configure avec succes par SDCIO depuis K3s !"
+    - path: /interface[name=ethernet-1/1]
+      value:
+        admin-state: enable
+        description: "Lien configure via SDCIO"
